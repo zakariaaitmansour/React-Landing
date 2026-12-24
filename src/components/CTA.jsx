@@ -1,5 +1,5 @@
 
-export default function CTA({ title, text, email }) {
+export default function Cta({ title, text, email }) {
   return (
     <section
       id="contact"
