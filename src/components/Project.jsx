@@ -14,7 +14,7 @@ const codeSnippet = `// App.jsx — Une page, des composants
   <Hero />
   <Program />
   <Project />
-  <CTA />
+  <Cta />
 </main>
 <Footer />`;
 
