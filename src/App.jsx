@@ -2,7 +2,7 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Program from "./components/Program";
 import Project from "./components/Project";
-import Cta from "./components/Cta";
+import CTA from "./components/CTA.jsx";
 import Footer from "./components/Footer";
 
 export default function App() {
@@ -13,7 +13,7 @@ export default function App() {
         <Hero />
         <Program />
         <Project />
-        <Cta
+        <CTA
           title="Construisez votre première page React."
           text="Un brief, cinq jours, un projet livré."
           email="contact@najm-digital.ma"
